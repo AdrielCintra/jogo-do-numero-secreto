@@ -21,6 +21,8 @@ function exibirTextoInicial(){
     exibirTextoNaTela('p', 'Descubra o número secreto entre 1 e 100!');
 }
 
+exibirTextoInicial();
+
 function verificarChute(){
     let chute = document.querySelector('input').value;
     if (chute == numeroSecreto){
@@ -69,4 +71,5 @@ function reiniciarJogo(){
     tentativas = 1;
     exibirTextoInicial();
     document.getElementById('reiniciar').setAttribute('disabled', true);
+
 }
